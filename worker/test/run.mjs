@@ -103,6 +103,18 @@ ok('stop can only be tightened', () => {
   assert.equal(eng.applyDecision(r, { actions: [{ type: 'move_stop', coin: 'BTC', stop: 95000 }] }, P, T0)[0].result, 'rejected');
   assert.equal(eng.applyDecision(r, { actions: [{ type: 'move_stop', coin: 'BTC', stop: 99000 }] }, P, T0)[0].result, 'filled');
 });
+ok('adding to a position cannot loosen its stop', () => {
+  const r = mk('xy_xtony');
+  eng.applyDecision(r, { actions: [open({ margin_pct: 5, stop: 99000 })] }, P, T0);
+  const [wide] = eng.applyDecision(r, { actions: [open({ margin_pct: 5, stop: 95000 })] }, P, T0);
+  assert.equal(wide.result, 'filled'); assert.equal(r.positions[0].stop, 99000); assert.ok(wide.notes.some(n => n.includes('放宽')));
+  const [tight] = eng.applyDecision(r, { actions: [open({ margin_pct: 5, stop: 99500 })] }, P, T0);
+  assert.equal(tight.result, 'filled'); assert.equal(r.positions[0].stop, 99500);
+  const s = mk('xy_xtony');
+  eng.applyDecision(s, { actions: [open({ side: 'short', margin_pct: 5, stop: 101000 })] }, P, T0);
+  eng.applyDecision(s, { actions: [open({ side: 'short', margin_pct: 5, stop: 105000 })] }, P, T0);
+  assert.equal(s.positions[0].stop, 101000);
+});
 ok('take-profit closes the stated share, stop wins inside one candle', () => {
   const r = mk('xy_xtony');
   eng.applyDecision(r, { actions: [open({ take_profit: [{ price: 102000, pct: 50 }] })] }, P, T0);
