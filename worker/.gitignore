@@ -1,0 +1,5 @@
+node_modules
+test/.bundle.mjs
+.wrangler
+.dev.vars
+test/.demo.mjs

@@ -1,0 +1,17 @@
+{
+  "name": "donut-kol-paper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "esbuild test/run.mjs --bundle --platform=node --format=esm --outfile=test/.bundle.mjs --log-level=warning && node test/.bundle.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "markets": "node scripts/markets.mjs",
+    "demo": "esbuild scripts/demo.mjs --bundle --platform=node --format=esm --outfile=test/.demo.mjs --log-level=warning && node test/.demo.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "wrangler": "^3.90.0"
+  }
+}

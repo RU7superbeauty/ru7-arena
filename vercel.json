@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "installCommand": "echo skip",
+  "buildCommand": "node tools/avatars.mjs",
+  "outputDirectory": "public",
+  "framework": null,
+  "headers": [{ "source": "/traders.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }] }]
+}

@@ -1,0 +1,22 @@
+name = "donut-kol-paper"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# 每 5 分钟检查一次止损止盈；到了每个运行自己的决策间隔才调用模型
+[triggers]
+crons = ["*/5 * * * *"]
+
+# 运行 `npx wrangler kv namespace create RUNS` 后把返回的 id 填到这里
+[[kv_namespaces]]
+binding = "RUNS"
+id = "092b6498397449bbb2b7382f96bc48f0"
+
+[vars]
+# 允许 artifact 站和 arena 子域名调用；多个来源用逗号分开。本地调试可以临时改成 "*"
+ALLOWED_ORIGIN = "https://artifact.donutlabs.dev,https://arena.ru7.one"
+
+# 密钥用 `npx wrangler secret put <名字>` 设置，不要写进这个文件：
+#   OPENROUTER_API_KEY  OpenRouter 的 key
+#   RUN_KEY             页面上开跑、停跑要填的口令
+#   MODELS              可选，覆盖 src/models.json，例如
+#                       [{"key":"claude-fable","label":"Claude Fable","openrouter":"<OpenRouter 模型 ID>"}]

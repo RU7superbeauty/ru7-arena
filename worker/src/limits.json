@@ -1,0 +1,573 @@
+{
+ "xy_xtony": {
+  "name": "0xtony",
+  "maxAccountLev": 3,
+  "maxTradeLev": 10,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：账户 2-3 倍",
+   "maxTradeLev": "他的规则：10 倍逐仓",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "banmuxia": {
+  "name": "半木夏",
+  "maxAccountLev": 2,
+  "maxTradeLev": 2,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": 3,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：加仓后总杠杆 2 倍",
+   "maxTradeLev": "他的规则",
+   "riskPerTradePct": "Donut 默认",
+   "maxStopDistPct": "他的规则：损失达到仓位 3% 止损",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "laoemo": {
+  "name": "老恶魔",
+  "maxAccountLev": 20,
+  "maxTradeLev": 35,
+  "altTradeLev": null,
+  "riskPerTradePct": null,
+  "slices": 8,
+  "maxStopDistPct": 3,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：综合 10-20 倍",
+   "maxTradeLev": "他的规则：红线 35 倍",
+   "slices": "份数 5-10 是他的规则，8 是 Donut 默认",
+   "maxStopDistPct": "他的规则：短线止损 3% 以内",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "bitlanglang": {
+  "name": "Bit浪浪",
+  "maxAccountLev": 10,
+  "maxTradeLev": 10,
+  "altTradeLev": 5,
+  "riskPerTradePct": 10,
+  "slices": 3,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": [
+   3,
+   120
+  ],
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "由 3 份 × 10 倍推出",
+   "maxTradeLev": "他的规则：BTC/ETH 单笔 10 倍",
+   "altTradeLev": "他的规则：山寨 5 倍",
+   "riskPerTradePct": "他的规则：单笔止损金额不超过 10%",
+   "slices": "他的规则：3 份，每次 1 份",
+   "haltConsecutiveStops": "Donut 默认：2 小时内连续 3 笔止损",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "Keyshotvv": {
+  "name": "Keyshotvv",
+  "maxAccountLev": 5,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "他的规则：早年 2-5 倍",
+   "riskPerTradePct": "他的规则：按风险 1-2%",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "yuren477": {
+  "name": "余人",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "xiaomustock": {
+  "name": "川沐",
+  "maxAccountLev": 4,
+  "maxTradeLev": 10,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "由杠杆部分 4 成 × 10 倍推出",
+   "maxTradeLev": "他的规则：杠杆部分 5 或 10 倍",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "OuYangZhuaiBai": {
+  "name": "欧阳拽白",
+  "maxAccountLev": 2,
+  "maxTradeLev": 2,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": [
+   3,
+   10080
+  ],
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：总仓位杠杆 2 倍",
+   "maxTradeLev": "他的规则",
+   "riskPerTradePct": "Donut 默认",
+   "haltConsecutiveStops": "Donut 默认：连续 3 笔止损",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "zemummy1": {
+  "name": "十老板",
+  "maxAccountLev": 2,
+  "maxTradeLev": 3,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 10,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认：资金大后低杠杆",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "他的规则：账户回撤 10% 提醒",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "feizhaibtc": {
+  "name": "肥宅比特币",
+  "maxAccountLev": 2,
+  "maxTradeLev": 2,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：整体平均 2 倍",
+   "maxTradeLev": "他的规则",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "Btc_kking": {
+  "name": "KK",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": 4,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "altTradeLev": "他的规则：山寨 5 倍已算高",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "Jingxin147741": {
+  "name": "枯木逢春",
+  "maxAccountLev": 5,
+  "maxTradeLev": 10,
+  "altTradeLev": null,
+  "riskPerTradePct": null,
+  "slices": 20,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": [
+   3,
+   1440
+  ],
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "slices": "他的规则：20 份分仓",
+   "haltConsecutiveStops": "Donut 默认：连续 3 笔止损",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "1kbxx": {
+  "name": "安东尼",
+  "maxAccountLev": 1,
+  "maxTradeLev": 10,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "由合约不超过资金 10% × 10 倍推出",
+   "maxTradeLev": "他的规则：合约 5-10 倍",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "thankUcrypto": {
+  "name": "熬鹰",
+  "maxAccountLev": 5,
+  "maxTradeLev": 5,
+  "altTradeLev": 1,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "他的规则：BTC/ETH 5 倍",
+   "altTradeLev": "他的规则：山寨 1 倍",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "NRenjoy8": {
+  "name": "黑马",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "btc7875": {
+  "name": "Btc星辰",
+  "maxAccountLev": 3,
+  "maxTradeLev": 10,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认：跟单体检超过 10 倍提示",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "yangmingzb": {
+  "name": "YANGMING.C",
+  "maxAccountLev": 5,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": 10,
+  "noAddAgainstPct": 2,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "他的规则：小资金 3-5 倍；交割单开仓杠杆中位也是 5 倍",
+   "riskPerTradePct": "Donut 默认",
+   "maxAdverseMovePct": "交割单：亏损最大的 10% 单子反向超过 12.6%，提前到 10% 平掉",
+   "noAddAgainstPct": "交割单：逆势加空超过 2% 的单子合计亏损",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "daidaibtc": {
+  "name": "带带带比特",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 3,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "他的规则：单笔回撤总资金 3% 他受不了，极限 5%",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "yuyuvkx": {
+  "name": "予与",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": 0.1,
+  "src": {
+   "maxAccountLev": "他的规则：个人账户短线 3 倍，带单 1.5 倍",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "Donut 默认",
+   "noAddAgainstPct": "他的规则：浮亏不补仓，按逆向超过 0.1% 就不许加执行",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "jesse100": {
+  "name": "百年后的Jesse",
+  "maxAccountLev": 3,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "Donut 默认",
+   "maxTradeLev": "Donut 默认",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "dotyyds1234": {
+  "name": "憨巴龙王",
+  "maxAccountLev": 1,
+  "maxTradeLev": 5,
+  "altTradeLev": null,
+  "riskPerTradePct": 2,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 20,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：抄底最好不加杠杆",
+   "maxTradeLev": "他的规则：早年玩山寨 5 倍",
+   "riskPerTradePct": "Donut 默认",
+   "haltDrawdownPct": "Donut 默认",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ },
+ "Vida_BWE": {
+  "name": "Vida",
+  "maxAccountLev": 1,
+  "maxTradeLev": 1,
+  "altTradeLev": null,
+  "riskPerTradePct": 1,
+  "slices": null,
+  "maxStopDistPct": null,
+  "haltDrawdownPct": 5,
+  "haltConsecutiveStops": null,
+  "maxAdverseMovePct": null,
+  "noAddAgainstPct": null,
+  "src": {
+   "maxAccountLev": "他的规则：不用杠杆",
+   "maxTradeLev": "他的规则：不用杠杆",
+   "riskPerTradePct": "Donut 默认：他的目标是全年回撤 2% 以内",
+   "haltDrawdownPct": "Donut 默认：他的目标是回撤 2% 以内，这里放到 5% 停跑",
+   "coins": "Donut 默认：模拟盘只放 BTC、纳指、黄金"
+  },
+  "coins": [
+   "BTC",
+   "NDX",
+   "GOLD"
+  ]
+ }
+}

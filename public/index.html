@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RU7 Arena · 交易员 agent 换模型跑</title>
+<meta name="description" content="选一位交易员，看他的风格和 agent，再看不同模型跑这套规则的回测和模拟盘结果。">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="theme-tokens.css">
+<link rel="stylesheet" href="arena.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('arena-theme')==='light'?'light':'dark'}catch(e){}</script>
+</head>
+<body>
+<div class="top">
+  <img src="logo.jpg" alt="">
+  <h1>RU7 Arena <span style="color:var(--text2);font-weight:400">· 交易员 agent 换模型跑</span></h1>
+  <div class="tabs" id="tabs"><button type="button" data-view="traders">交易员</button><button type="button" data-view="board">总榜</button></div>
+  <span class="sp"></span>
+  <span class="st" id="st"></span>
+  <button class="tb2" type="button" data-act="theme" aria-label="切换明暗">◐</button>
+  <button class="tb2" type="button" data-act="settings">设置</button>
+</div>
+<main class="main">
+  <div id="viewTraders">
+    <div class="lead"><h2>选一位交易员，看<em>不同模型</em>怎么跑他的规则</h2><p>同一套规则、同一组硬上限，只换模型。回测和模拟盘都是模拟成交，不是实盘。</p></div>
+    <div class="sh">交易员 <span class="hint" id="railHint"></span><span class="sp"></span><div class="seg" id="groups"></div><button class="tb2 opt" type="button" data-rail="-1" aria-label="往左">‹</button><button class="tb2 opt" type="button" data-rail="1" aria-label="往右">›</button></div>
+    <div class="railw"><div class="rail" id="rail" role="tablist" aria-label="交易员"></div></div>
+    <div id="trader"><p class="empty">正在加载…</p></div>
+    <div id="perf"></div>
+  </div>
+  <div id="board" hidden></div>
+  <div class="foot"><ol>
+    <li>交易员的风格和规则按本人公开的帖子、长文或交易记录整理，每条规则的出处在「规则出处」里。没有经过交易员本人授权或认可，他们没有参与这个页面。</li>
+    <li>硬上限里标「本站默认」的数值是补的默认值，不是交易员本人的规则。</li>
+    <li>回测和模拟盘都按 Hyperliquid 行情模拟成交，含手续费和滑点假设，不是实盘。方向和时机多数由模型自己判断，不代表交易员本人的观点。场次少、时间短的时候，名次差别多半是运气。</li>
+    <li>不构成投资建议，不承诺收益。</li>
+  </ol></div>
+</main>
+
+<dialog id="dlgStart" aria-labelledby="dlgStartT"><form method="dialog" id="fStart">
+  <h2 id="dlgStartT">让模型跑一场</h2>
+  <p class="sub">每个选中的模型各开一个模拟账户，本金和间隔相同，规则和硬上限也相同。</p>
+  <div class="fl"><label>交易员<select name="trader" id="fTrader"></select></label><label>方式<select name="mode"><option value="backtest">回测（最近的历史行情）</option><option value="paper">实时模拟盘</option></select></label></div>
+  <fieldset class="models" id="fModels"><legend>模型</legend></fieldset>
+  <div class="fl"><label id="fDaysWrap">回测多久<select name="days"><option value="3">最近 3 天</option><option value="7" selected>最近 7 天</option><option value="14">最近 14 天</option><option value="30">最近 30 天</option><option value="90">最近 3 个月</option><option value="180">最近 6 个月</option></select></label><label>多久决策一次<select name="intervalMin"><option value="15">15 分钟</option><option value="60">1 小时</option><option value="240" selected>4 小时</option><option value="1440">1 天</option></select></label></div>
+  <div class="fl"><label>模拟本金（U）<input name="capital" type="number" min="100" step="100" value="10000" required></label><label>口令<input name="key" type="password" autocomplete="off"></label></div>
+  <p class="sub" id="fEst" style="margin:0"></p>
+  <div class="msg" id="fMsg" role="status"></div>
+  <div class="df"><button type="button" class="tb2" data-close>取消</button><button type="submit" class="tb2 pri" id="fGo">开跑</button></div>
+</form></dialog>
+<dialog id="dlgSet" aria-labelledby="dlgSetT"><form method="dialog" id="fSet">
+  <h2 id="dlgSetT">设置</h2>
+  <p class="sub">只存在这个浏览器里。</p>
+  <div class="fl one"><label>后端地址<input name="api" type="url"></label><label>口令（开跑和停止要用）<input name="key" type="password" autocomplete="off"></label></div>
+  <div class="msg" id="fSetMsg" role="status"></div>
+  <div class="df"><button type="button" class="tb2" data-close>取消</button><button type="submit" class="tb2 pri">保存并连接</button></div>
+</form></dialog>
+<script src="arena.js"></script>
+</body>
+</html>

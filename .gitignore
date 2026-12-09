@@ -1,0 +1,13 @@
+.vercel
+node_modules
+.wrangler
+.env
+.env.*
+*.pem
+.DS_Store
+worker/test/.bundle.mjs
+worker/test/.demo.mjs
+worker/node_modules
+**/wrangler-account.json
+.idea
+.vscode

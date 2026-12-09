@@ -1,0 +1,5 @@
+{
+  "BTC":  { "symbol": "BTC",        "dex": "",    "name": "比特币永续",             "class": "crypto",    "feePct": 0.045, "slipPct": 0.02 },
+  "NDX":  { "symbol": "xyz:XYZ100", "dex": "xyz", "name": "纳斯达克 100 指数永续", "class": "index",     "feePct": 0.09,  "slipPct": 0.05 },
+  "GOLD": { "symbol": "xyz:GOLD",   "dex": "xyz", "name": "黄金永续",               "class": "commodity", "feePct": 0.09,  "slipPct": 0.05 }
+}
