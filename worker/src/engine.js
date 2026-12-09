@@ -188,6 +188,9 @@ export function applyDecision(run, decision, prices, now) {
     if (pos) {
       const tot = pos.size + size;
       pos.entry = (pos.entry * pos.size + entry * size) / tot;
+      // an add may tighten the stop but never loosen it: same rule as move_stop
+      const keep = side === 'long' ? pos.stop > stop : pos.stop < stop;
+      if (keep) { stop = pos.stop; e.notes.push('加仓不能放宽止损，沿用原来更紧的止损（Donut 默认）'); }
       pos.size = tot; pos.origSize = tot; pos.stop = stop; pos.lev = lev; pos.adds = (pos.adds || 0) + 1;
       if (tps.length) pos.tps = tps;
     } else {

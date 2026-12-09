@@ -277,7 +277,10 @@ function openStart() {
   f.key.value = store.get('arena-key'); f.mode.value = S.scope; if (S.scope === 'backtest') f.intervalMin.value = '240'; syncStart();
   const m = $('#fMsg'); m.className = 'msg'; m.textContent = ''; $('#fGo').disabled = false; $('#dlgStart').showModal();
 }
-function syncStart() { const f = $('#fStart'), bt = f.mode.value === 'backtest'; $('#fDaysWrap').hidden = !bt; if (bt && +f.intervalMin.value < 60) f.intervalMin.value = '240';
+function syncStart() { const f = $('#fStart'), bt = f.mode.value === 'backtest'; $('#fDaysWrap').hidden = !bt;
+  // backtests decide at most once an hour (the backend enforces it), so the 15-minute choice is greyed out instead of being switched silently
+  $$('option', f.intervalMin).forEach(o => { if (+o.value < 60) { o.disabled = bt; o.textContent = bt ? '15 分钟（回测最短 1 小时）' : '15 分钟'; } });
+  if (bt && +f.intervalMin.value < 60) f.intervalMin.value = '240';
   $('#fEst').textContent = bt ? `每个模型大约调用 ${Math.ceil(+f.days.value * 1440 / +f.intervalMin.value)} 次。调用越多，跑得越久、花得越多。页面开着时会自动往前推。` : '从现在开始实时跑，每 5 分钟记一个点，曲线要等几分钟才出来。'; }
 $('#fStart').addEventListener('change', ev => { if (ev.target.name === 'mode' && ev.target.value === 'backtest') ev.currentTarget.intervalMin.value = '240'; syncStart(); });
 $('#fStart').addEventListener('submit', async ev => {
